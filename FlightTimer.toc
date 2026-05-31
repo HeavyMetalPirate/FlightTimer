@@ -1,0 +1,17 @@
+## Interface: 30300
+## Title: FlightTimer
+## Notes: Tracks and displays flight route durations and costs
+## Version: 1.0.0
+## Author: 
+## SavedVariables: FlightTimerDB
+
+Core.lua
+DataStore.lua
+Messages.lua
+FlightTracker.lua
+UI.lua
+Tooltip.lua
+RouteUI.lua
+MinimapButton.lua
+TaxiOverlay.lua
+Commands.lua
